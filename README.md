@@ -74,3 +74,16 @@ Ja lode ir aktīva:
 ### Ko var pievienot
 1) Bonusi(šaušanas gar sienam un atrums)
 2) Vairaki līmeņi un pretinieku tipi
+
+## Pārbaudes plāns
+| Tests | Sākuma stāvoklis | Spēlētāja darbība | Rezultāts |
+| --- | --- | --- | --- |
+| Vadība | Spēlētāja tanks atrodas laukuma centrā | Nospiest taustiņu W | playery palielinās par vienu vienību, tanks skatās uz augšu |
+| Objektu mijiedarbība | Tanks skatās pret pretinieku | Nospiest Space | lode izlidos un lido tiešu pretinieku virzienā un pēc saskaršanas ar viņu, score += x, pretinieks pazūd |
+| Spēles beigšana | Pretinieka lode lido tieši spēlētāja bāzes virzienā (isBaseDestroyed = false) | Spēlētāja tanks nepaspēja nobloķiet lodi | Pretinieka lode saskarās ar bāz(isBaseDestroyed = true) spēle beidzās |
+
+## Avoti
+
+1) Battle City Wikipedia - https://en.wikipedia.org/wiki/Battle_City
+2) Battle City Online - https://battlecityonline.com/ru/
+3) ReadMe atrašanas vieta - https://github.com/Alderioo/Battle-City
